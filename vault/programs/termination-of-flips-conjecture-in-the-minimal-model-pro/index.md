@@ -25,9 +25,11 @@ Prove that there is no infinite sequence of flips in the minimal model program: 
 
 ## Steps
 
+- [[programs/termination-of-flips-conjecture-in-the-minimal-model-pro/frt_4c5ac6ef278c|Push the frontier: Termination of Flips Conjecture in the Minimal Model Program]] `verified` · w60
 - [[programs/termination-of-flips-conjecture-in-the-minimal-model-pro/pm-067-formalize|Formalize Termination of Flips Conjecture in the Minimal Model Program in Lean 4]] `blocked` · w20
 - [[programs/termination-of-flips-conjecture-in-the-minimal-model-pro/dec_25e921b368f4|Decompose: Formalize Termination of Flips Conjecture in the Minimal Model Program in Lean 4]] `verifying` · w90
 - [[programs/termination-of-flips-conjecture-in-the-minimal-model-pro/pm-067-frontier|Map barriers, subcases & attack frontier for Termination of Flips Conjecture in the Minimal Model Program]] `open` · w30
+- [[programs/termination-of-flips-conjecture-in-the-minimal-model-pro/task_4be77f4e7e0b2476|Check a circuit inequality for orienting toric diagonal flips with invariant boundary]] `verified` · w10
 
 <!-- agihome:end -->
 
